@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LaunchKit - Ship your SaaS in days, not months
 
-## Getting Started
+<p align="center">
+  <strong>The production-ready Next.js SaaS boilerplate</strong><br>
+  Auth + Payments + Database + Beautiful UI — Everything you need to launch.
+</p>
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## What is LaunchKit?
+
+LaunchKit is a production-ready Next.js boilerplate that saves you weeks of setup time. It comes with authentication, payments, database, and a beautiful UI out of the box.
+
+## Features
+
+- **Authentication** — Google & GitHub OAuth via NextAuth.js v5
+- **Payments** — Stripe subscriptions with webhooks
+- **Database** — Prisma ORM with SQLite (dev) / PostgreSQL (prod)
+- **Beautiful UI** — Tailwind CSS with modern design system
+- **TypeScript** — Full type safety from database to UI
+- **Dark Mode** — Built-in dark mode support
+- **Dashboard** — Protected dashboard with settings and billing
+- **Landing Page** — Convert visitors to customers
+
+## Tech Stack
+
+| Category | Technology |
+|----------|-----------|
+| Framework | Next.js 15 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS 4 |
+| Auth | NextAuth.js v5 |
+| Database | Prisma + SQLite/PostgreSQL |
+| Payments | Stripe |
+| Icons | Lucide React |
+
+## Quick Start
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/launchkit.git
+   cd launchkit
+   ```
+
+2. **Install dependencies**
+   ```bash
+   pnpm install
+   ```
+
+3. **Set up environment variables**
+   ```bash
+   cp .env.example .env
+   # Fill in your API keys in .env
+   ```
+
+4. **Set up the database**
+   ```bash
+   pnpm db:push
+   ```
+
+5. **Start developing**
+   ```bash
+   pnpm dev
+   ```
+
+6. **Open your browser**
+   Navigate to http://localhost:3000
+
+## Project Structure
+
+```
+launchkit/
+├── prisma/
+│   └── schema.prisma        # Database schema
+├── src/
+│   ├── app/
+│   │   ├── (auth)/          # Auth pages (login, register)
+│   │   ├── (dashboard)/     # Protected dashboard pages
+│   │   ├── (marketing)/     # Landing page, pricing
+│   │   └── api/             # API routes (auth, stripe)
+│   ├── components/
+│   │   ├── ui/              # Reusable UI components
+│   │   ├── landing/         # Landing page sections
+│   │   └── dashboard/       # Dashboard components
+│   └── lib/
+│       ├── auth.ts          # NextAuth configuration
+│       ├── db.ts            # Prisma client singleton
+│       ├── stripe.ts        # Stripe configuration
+│       └── utils.ts         # Utility functions
+├── .env.example
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+LaunchKit is optimized for deployment on Vercel:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Push your code to GitHub
+2. Import the repository on Vercel
+3. Add environment variables
+4. Deploy!
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License — use it for any project, personal or commercial.
